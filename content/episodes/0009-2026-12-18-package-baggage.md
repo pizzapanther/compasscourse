@@ -7,6 +7,6 @@
   media_size: 29787285
   video_url: https://media.wildwoodag.xyz/true-north/e09-packages-baggage-true-north.mp4
   video_size: 574270964
-  rumble_url: https://rumble.com/v7jyjye-interview-with-chaplain-robert-f-land.html
-  godcaster_url: https://gcfm.link/sl/472Z345281242
+  rumble_url: https://rumble.com/v7kdqyk-packages-or-baggage-which-will-it-be-for-you.html
+  godcaster_url: https://gcfm.link/sl/472Z2a14efa0a
 }
